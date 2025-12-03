@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VÉLUX - Premium Men's Fashion</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+        <div class="container">
+            <!-- Brand Logo -->
+            <a class="navbar-brand" href="#">LUX</a>
+            
+            <!-- Mobile Toggle Button -->
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            
+            <!-- Navigation Links -->
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="#home">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#products">Collection</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#about">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contact">Contact</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO SECTION - Main Banner -->
+    <section class="hero-section" id="home">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-8 text-center hero-content">
+                    <h1 class="hero-title">Élégance Masculine</h1>
+                    <p class="hero-subtitle">Discover our exclusive collection of premium men's fashion. Crafted for the modern gentleman.</p>
+                    <a href="#products" class="btn hero-btn">Explore Collection</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PRODUCTS SECTION - Featured Items -->
+    <section class="products-section" id="products">
+        <div class="container">
+            <!-- Section Header -->
+            <h2 class="section-title">Featured Collection</h2>
+            <p class="section-subtitle">Timeless pieces for the distinguished gentleman</p>
+            
+            <!-- Products Grid using Bootstrap Grid -->
+            <div class="row g-4">
+                <!-- Product Card 1 - Blazer -->
+                <div class="col-lg-3 col-md-6 col-sm-12">
+                    <div class="card product-card">
+                        <div class="product-image-wrapper">
+                            <div class="product-icon">
+                                <img src="./blazer.jpg"  height="350" width="305"></div>
+                            <span class="product-badge">New</span>
+                        </div>
+                        <div class="card-body product-card-body">
+                            <h3 class="product-title">Premium Blazer</h3>
+                            <div class="product-price">€349.00</div>
+                            <p class="product-description">Tailored Italian wool blazer with classic fit. Perfect for business or formal occasions.</p>
+                            <button class="btn shop-now-btn">Shop Now</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product Card 2 - Dress Shirt -->
+                <div class="col-lg-3 col-md-6 col-sm-12">
+                    <div class="card product-card">
+                        <div class="product-image-wrapper">
+                            <div class="product-icon">
+                                <img src="./Dress _Shirt.jpg" height="350" width="305"></div>
+                            <span class="product-badge">Trending</span>
+                        </div>
+                        <div class="card-body product-card-body">
+                            <h3 class="product-title">Dress Shirt</h3>
+                            <div class="product-price">€129.00</div>
+                            <p class="product-description">Egyptian cotton dress shirt with mother-of-pearl buttons. Impeccable craftsmanship.</p>
+                            <button class="btn shop-now-btn">Shop Now</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product Card 3 - Leather Shoes -->
+                <div class="col-lg-3 col-md-6 col-sm-12">
+                    <div class="card product-card">
+                        <div class="product-image-wrapper">
+                            <div class="product-icon">
+                                <img src="./shoes.jpg"alt="Oxford Shoes" height="350" width="305"></div>
+                            <span class="product-badge">Bestseller</span>
+                        </div>
+                        <div class="card-body product-card-body">
+                            <h3 class="product-title">Oxford Shoes</h3>
+                            <div class="product-price">€279.00</div>
+                            <p class="product-description">Handcrafted leather Oxford shoes with Goodyear welted construction for lasting elegance.</p>
+                            <button class="btn shop-now-btn">Shop Now</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product Card 4 - Watch -->
+                <div class="col-lg-3 col-md-6 col-sm-12">
+                    <div class="card product-card">
+                        <div class="product-image-wrapper">
+                             <div class="product-icon">
+                                <img src="./watch.avif"alt="Swiss Watch" height="350" width="305"></div>
+                            <span class="product-badge">Luxury</span>
+                        </div>
+                        <div class="card-body product-card-body">
+                            <h3 class="product-title">Swiss Watch</h3>
+                            <div class="product-price">€899.00</div>
+                            <p class="product-description">Automatic movement Swiss timepiece with sapphire crystal. Sophisticated and timeless.</p>
+                            <button class="btn shop-now-btn">Shop Now</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+    <!-- FOOTER - Company Information & Links -->
+    <footer id="contact">
+        <div class="container">
+            <div class="row">
+                <!-- About Column -->
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <h3 class="footer-title">LUX</h3>
+                    <p class="footer-text">Premium men's fashion for the modern gentleman. We curate timeless pieces that embody sophistication and elegance.</p>
+                    <div class="mt-4">
+                        <a href="#" class="social-icon">📘</a>
+                        <a href="#" class="social-icon">📷</a>
+                        <a href="#" class="social-icon">🐦</a>
+                        <a href="#" class="social-icon">💼</a>
+                    </div>
+                </div>
+
+                <!-- Quick Links Column -->
+                <div class="col-lg-2 col-md-6 mb-4">
+                    <h3 class="footer-title">Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#products">Collection</a></li>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#">Lookbook</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+
+                <!-- Customer Service Column -->
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <h3 class="footer-title">Customer Care</h3>
+                    <ul class="footer-links">
+                        <li><a href="#">Shipping & Delivery</a></li>
+                        <li><a href="#">Returns & Exchange</a></li>
+                        <li><a href="#">Size Guide</a></li>
+                        <li><a href="#">FAQ</a></li>
+                        <li><a href="#">Care Instructions</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact Column -->
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <h3 class="footer-title">Contact Us</h3>
+                    <p class="footer-text">
+                        <strong>Email:</strong><br>
+                        hello@lux-fashion.com<br><br>
+                        <strong>Phone:</strong><br>
+                        +33 1 23 45 67 89<br><br>
+                        <strong>Address:</strong><br>
+                        123 Avenue des Champs-Élysées<br>
+                        75008 Paris, France
+                    </p>
+                </div>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
